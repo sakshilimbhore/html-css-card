@@ -1,11 +1,126 @@
-<!DOCTYPE html>
+
+    <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Product Cards</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 30px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-bottom: 30px;
+        }
+
+        .container {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 25px;
+        }
+
+        .card {
+            width: 250px;
+            background-color: white;
+
+            /* Border */
+            border: 2px solid #ddd;
+
+            /* Border Radius */
+            border-radius: 15px;
+
+            /* Padding */
+            padding: 20px;
+
+            /* Margin */
+            margin: 10px;
+
+            text-align: center;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+
+        .card img {
+            width: 180px;
+            height: 150px;
+            object-fit: cover;
+            border-radius: 10px;
+        }
+
+        .card h2 {
+            color: #222;
+            margin: 15px 0 10px;
+        }
+
+        .card p {
+            color: #666;
+            padding: 5px;
+        }
+
+        .price {
+            color: green;
+            font-size: 20px;
+            font-weight: bold;
+            margin: 15px;
+        }
+
+        .buy-button {
+            background-color: #007bff;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            padding: 10px 20px;
+            margin-top: 10px;
+            cursor: pointer;
+        }
+
+        .buy-button:hover {
+            background-color: #0056b3;
+        }
+    </style>
 </head>
+
 <body>
-    
+
+    <h1>My Product Store</h1>
+
+    <div class="container">
+
+        <!-- Shoe Card -->
+        <div class="card">
+            <img src="https://via.placeholder.com/180x150?text=Shoe" alt="Shoe">
+            <h2>Running Shoes</h2>
+            <p>Comfortable and stylish shoes for running and everyday use.</p>
+            <div class="price">₹1,999</div>
+            <button class="buy-button">Buy Now</button>
+        </div>
+
+        <!-- Book Card -->
+        <div class="card">
+            <img src="https://via.placeholder.com/180x150?text=Book" alt="Book">
+            <h2>Web Development Book</h2>
+            <p>Learn HTML, CSS and JavaScript with this beginner-friendly book.</p>
+            <div class="price">₹499</div>
+            <button class="buy-button">Buy Now</button>
+        </div>
+
+        <!-- Headphone Card -->
+        <div class="card">
+            <img src="https://via.placeholder.com/180x150?text=Headphones" alt="Headphones">
+            <h2>Wireless Headphones</h2>
+            <p>Enjoy high-quality sound with comfortable wireless headphones.</p>
+            <div class="price">₹1,499</div>
+            <button class="buy-button">Buy Now</button>
+        </div>
+
+    </div>
+
 </body>
 </html>
